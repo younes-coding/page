@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="Style.css" />
+  </head>
+  <body>
+    <header>
+      <a href="" class="logo">Younes</a>
+      <ul>
+        <li><a href="" class="active">Home</a></li>
+        <li><a href="">Prodects</a></li>
+        <li><a href="">Shop</a></li>
+        <li><a href="">Abouat</a></li>
+        <li><a href="">Contact</a></li>
+      </ul>
+    </header>
+    <section class="main">
+      <img src="images/stars1.webp" alt="" id="stars" />
+      <h2 class="Younes">younes</h2>
+      <img src="images/moon2.webp" alt="" id="moon" />
+      <img src="images/mountains3.webp" alt="" id="mountains3" />
+      <img src="images/mountains4.webp" alt="" id="mountains4" />
+      <img src="images/river5.webp" alt="" id="river" />
+      <img src="images/boat6.webp" alt="" id="boat" />
+      <img src="images/mountains7.webp" alt="" id="mountains7" />
+    </section>
+    <script>
+      let stars = document.getElementById("stars");
+      let moon = document.getElementById("moon");
+      let mountains3 = document.getElementById("mountains3");
+      let mountains4 = document.getElementById("mountains4");
+      let river = document.getElementById("river");
+      let boat = document.getElementById("boat");
+      let Younes = document.querySelector(" .Younes");
+      window.onscroll = function () {
+        let value = scrollY;
+        stars.style.left = value + "px";
+        moon.style.top = value * 4 + "px";
+        mountains3.style.top = value * 2 + "px";
+        mountains4.style.top = value * 1.5 + "px";
+        river.style.top = value * +"px";
+        boat.style.top = value * +"px";
+        boat.style.left = value * 3 + "px";
+        Younes.style.fontSize = value + "px";
+        if (scrollY >= 67) {
+          Younes.style.fontSize = 67 + "px";
+          Younes.style.position = "fixed";
+          if (scrollY >= 300) {
+            Younes.style.display = "none";
+          } else {
+            Younes.style.display = "block";
+          }
+          if (scrollY >= 90) {
+            document.querySelector(".main").style.background =
+              "linear-gradient(rgb(40 131 157), rgb(39, 0, 44))";
+          } else {
+             document.querySelector(".main").style.background =
+              "linear-gradient(rgb(45, 26, 48),rgb(39, 0, 44))";
+          }
+        }
+      };
+    </script>
+    <div class="content">
+      <h2>Lorem ipsum dolor sit amet.</h2>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero animi
+        optio explicabo. Eum quae pariatur accusamus eligendi libero, labore
+        repellendus voluptatibus distinctio, quibusdam magnam sed eos delectus
+        esse, magni officiis debitis? Earum est velit deleniti facilis ex ipsam
+        cumque quis eveniet architecto obcaecati ratione dicta placeat dolorum
+        dolore aliquid reprehenderit amet harum laborum a, fuga quidem accusamus
+        ducimus cum! Deserunt mollitia, qui quas facere delectus molestias harum
+        odio impedit, voluptatibus debitis unde nobis placeat vel ipsum quisquam
+        facilis, aut odit? Libero laudantium tempore aut veritatis fuga nemo
+        beatae, eveniet labore odio? Nesciunt sequi ex id provident quo,
+        temporibus nostrum ipsa.
+      </p>
+      <br />
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero animi
+        optio explicabo. Eum quae pariatur accusamus eligendi libero, labore
+        repellendus voluptatibus distinctio, quibusdam magnam sed eos delectus
+        esse, magni officiis debitis? Earum est velit deleniti facilis ex ipsam
+        cumque quis eveniet architecto obcaecati ratione dicta placeat dolorum
+        dolore aliquid reprehenderit amet harum laborum a, fuga quidem accusamus
+        ducimus cum! Deserunt mollitia, qui quas facere delectus molestias harum
+        odio impedit, voluptatibus debitis unde nobis placeat vel ipsum quisquam
+        facilis, aut odit? Libero laudantium tempore aut veritatis fuga nemo
+        beatae, eveniet labore odio? Nesciunt sequi ex id provident quo,
+        temporibus nostrum ipsa.
+      </p>
+      <br />
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero animi
+        optio explicabo. Eum quae pariatur accusamus eligendi libero, labore
+        repellendus voluptatibus distinctio, quibusdam magnam sed eos delectus
+        esse, magni officiis debitis? Earum est velit deleniti facilis ex ipsam
+        cumque quis eveniet architecto obcaecati ratione dicta placeat dolorum
+        dolore aliquid reprehenderit amet harum laborum a, fuga quidem accusamus
+        ducimus cum! Deserunt mollitia, qui quas facere delectus molestias harum
+        odio impedit, voluptatibus debitis unde nobis placeat vel ipsum quisquam
+        facilis, aut odit? Libero laudantium tempore aut veritatis fuga nemo
+        beatae, eveniet labore odio? Nesciunt sequi ex id provident quo,
+        temporibus nostrum ipsa.
+      </p>
+    </div>
+  </body>
+</html>
